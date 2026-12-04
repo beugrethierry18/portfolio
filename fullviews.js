@@ -108,7 +108,10 @@
     const sourceUnavailable = hasLocalSource && !localPagesAvailable && !hasHostedSourcePages
       ? `<section class="panel"><p class="note">${escapeHtml(text.localPagesUnavailable)}</p></section>`
       : "";
-    const githubUrl = getSourceUrl(project.githubUrl) || "#";
+    const githubUrl = getSourceUrl(project.githubUrl);
+    const githubLink = githubUrl
+      ? `<a href="${escapeHtml(githubUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(text.sourceLink)} ↗</a>`
+      : "";
 
     return `<!doctype html>
 <html lang="${lang}">
@@ -148,7 +151,7 @@
   </style>
 </head>
 <body>
-  <div class="source-ribbon"><span><strong>${escapeHtml(text.sourceLabel)} :</strong> <code>${escapeHtml(project.sourcePath)}</code></span><a href="${escapeHtml(githubUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(text.sourceLink)} ↗</a></div>
+  <div class="source-ribbon"><span><strong>${escapeHtml(text.sourceLabel)} :</strong> <code>${escapeHtml(project.sourcePath)}</code></span>${githubLink}</div>
   <main class="layout">
     <header class="hero">
       <p class="eyebrow">${escapeHtml(text.source)}</p>
