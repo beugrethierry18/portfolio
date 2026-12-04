@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ecfdf5"/>
+      <stop offset="1" stop-color="#ccfbf1"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="28" fill="url(#background)"/>
+  <rect x="40" y="42" width="560" height="276" rx="20" fill="#fff" stroke="#a7f3d0" stroke-width="2"/>
+  <circle cx="92" cy="96" r="20" fill="#059669"/>
+  <path d="M84 96h16M92 88v16" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <text x="128" y="103" fill="#064e3b" font-family="Arial, sans-serif" font-size="28" font-weight="700">Study Group Planner</text>
+  <rect x="72" y="148" width="496" height="54" rx="12" fill="#ecfdf5"/>
+  <text x="96" y="182" fill="#065f46" font-family="Arial, sans-serif" font-size="20">Study sessions · Availability · Collaboration</text>
+  <rect x="72" y="224" width="150" height="60" rx="12" fill="#d1fae5"/>
+  <rect x="244" y="224" width="150" height="60" rx="12" fill="#d1fae5"/>
+  <rect x="416" y="224" width="152" height="60" rx="12" fill="#d1fae5"/>
+  <path d="M105 254h84M277 254h84M449 254h84" stroke="#059669" stroke-width="8" stroke-linecap="round"/>
+</svg>

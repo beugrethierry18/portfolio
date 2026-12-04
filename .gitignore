@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+.env
+.env.*
+!.env.example
+assets/previews/app-famille.png
+assets/previews/study-group.png
+assets/previews/portfolio-blog.png
