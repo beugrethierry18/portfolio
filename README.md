@@ -19,7 +19,7 @@ Portfolio bilingue de **Thierry Beugre, ingénieur électricien et apprenant en 
 - **Réseaux sociaux** : les liens GitHub, LinkedIn, CodePen et freeCodeCamp sont dans « Retrouvez-moi »; freeCodeCamp reprend l’icône Font Awesome utilisée dans l’exercice HYF.
 - **Confidentialité des aperçus** : Study Group et Family Hub utilisent des visuels neutres; les noms de membres, les détails familiaux/budgétaires et l'ancienne capture du portfolio ne sont pas publiés.
 - **Validation de fin de cours protégée par code** :
-  - Dans la section **Cursus HackYourFuture**, entrez le code secret **`HYF2026`** pour déverrouiller l'édition des modules et marquer *Career Training* (ou tout autre cours) comme terminé (`localStorage`). Pour changer ce code, calculez le nouveau hash FNV-1a dans `script.js` (`EXPECTED_CODE_HASH`).
+  - Dans la section **Cursus HackYourFuture**, entrez le code secret **``** pour déverrouiller l'édition des modules et marquer *Career Training* (ou tout autre cours) comme terminé (`localStorage`). Pour changer ce code, calculez le nouveau hash FNV-1a dans `script.js` (`EXPECTED_CODE_HASH`).
   - **Inclus** : `devin/recipeApp` (`recipe-app` & `render`), `hyf-foundation` (toutes branches : HTML/CSS, Git, AI, JS Weeks 1–4, Web Architecture, Database SQLite, Intro-to-Backend, Intro-to-Frontend), `Practice Thierry` (`Study-JS`, `Gemini-Javascript`, `Gemini-backend`, `Faiz Dev`, `Navbar`, `HYF-week 1`, `Test`, `git-practice`), GitHub (`WaveRivers-surf-school`, `Order-Form`), et Vibe Coding (`study-Group`, `app famille`).
   - **Strictement exclus** : `hyf-classroom`, `StilleOgRolligTV`, et `Study-Group-HYF-CONSERVE` (aucun doublon).
 
